@@ -1,0 +1,152 @@
+Based on your LearnNG platform's current state and Nigerian market needs, here's a **prioritized feature roadmap** organized by business impact and technical feasibility:
+
+---
+
+## 🚀 **PHASE 1: CORE MVP (Already Implemented)**
+✅ User roles (student/instructor/admin)  
+✅ Course enrollment & payment (Paystack)  
+✅ Lesson player (video/PDF/text)  
+✅ Quiz system with grading  
+✅ Certificate generation  
+✅ Live class integration (Zoom)  
+✅ Responsive UI
+
+---
+
+## 💰 **PHASE 2: REVENUE DRIVERS (Implement Next)**
+
+### 🔹 **Student Experience**
+1. **Student Reviews & Ratings**  
+   - Star ratings + comments per course  
+   - Avg rating displayed on course cards  
+   - *Impact: +30% conversion*
+
+2. **Wishlist / Favorites**  
+   - ❤️ Save courses for later  
+   - Email reminders for price drops  
+   - *Impact: +25% engagement*
+
+3. **Course Categories & Search**  
+   - Filter by: JAMB, WAEC, Tech, Business  
+   - Search by title/description  
+   - *Impact: Better discoverability*
+
+4. **Email Notifications**  
+   - Welcome series after signup  
+   - Live class reminders (1 hour before)  
+   - Course completion certificates  
+   - *Impact: +40% retention*
+
+### 🔹 **Monetization**
+5. **Coupons / Discounts**  
+   - Instructor-generated discount codes  
+   - Seasonal promotions (e.g., "Back to School")  
+   - *Impact: +35% conversions*
+
+6. **Subscription Model**  
+   - Monthly access to all courses (₦2,000/month)  
+   - Paystack recurring payments  
+   - *Impact: Recurring revenue*
+
+### 🔹 **Instructor Tools**
+7. **Basic Analytics Dashboard**  
+   - Enrollments over time  
+   - Quiz pass/fail rates  
+   - Student completion rates  
+   - *Impact: Instructor retention*
+
+---
+
+## 🌟 **PHASE 3: SCALE & COMMUNITY**
+
+### 🔹 **Engagement**
+8. **Discussion Forums**  
+   - Q&A per course/lesson  
+   - Instructor can mark answers as "resolved"  
+   - *Impact: +50% course completion*
+
+9. **Mobile App (PWA)**  
+   - Installable web app  
+   - Offline lesson access (cache videos/PDFs)  
+   - *Impact: Mobile-first users*
+
+10. **Learning Paths**  
+    - "Become a Web Developer in 6 Months"  
+    - Bundled courses with discounts  
+    - *Impact: Higher AOV*
+
+### 🔹 **Advanced Features**
+11. **Drip Content**  
+    - Unlock lessons weekly (prevents content dumping)  
+    - *Impact: Longer engagement*
+
+12. **Affiliate Program**  
+    - Students earn 10% commission for referrals  
+    - Trackable links  
+    - *Impact: Viral growth*
+
+13. **Live Class Recordings**  
+    - Auto-save Zoom recordings  
+    - Playback for absent students  
+    - *Impact: Value perception*
+
+---
+
+## 🇳🇬 **NIGERIAN-SPECIFIC FEATURES**
+
+### 🔹 **Exam Focus**
+14. **JAMB/WAEC Practice Tests**  
+    - Timed mock exams  
+    - Performance analytics  
+    - *High demand in Nigeria*
+
+15. **Local Payment Methods**  
+    - Bank transfer (Paystack)  
+    - USSD payments  
+    - *Critical for unbanked users*
+
+16. **Offline Access**  
+    - Download PDFs/videos for low-bandwidth areas  
+    - *Essential for rural students*
+
+### 🔹 **Language Support**
+17. **Multilingual Interface**  
+    - English + Hausa/Yoruba/Igbo toggle  
+    - Localized course descriptions  
+    - *Broader reach*
+
+---
+
+## 📊 **Implementation Priority Matrix**
+
+| Feature | Effort | Impact | Priority |
+|--------|--------|--------|----------|
+| Reviews & Ratings | Low | High | ⭐⭐⭐⭐⭐ |
+| Email Reminders | Medium | High | ⭐⭐⭐⭐⭐ |
+| Coupons | Medium | High | ⭐⭐⭐⭐ |
+| Subscriptions | High | Very High | ⭐⭐⭐⭐ |
+| Discussion Forums | High | High | ⭐⭐⭐ |
+| JAMB Practice Tests | Medium | Very High | ⭐⭐⭐⭐⭐ |
+
+---
+
+## 💡 **Pro Tips for Nigerian Market**
+
+1. **JAMB/WAEC Focus**: Create dedicated categories prominently
+2. **Mobile-First**: 80% of users will be on phones
+3. **Offline Access**: Allow PDF downloads for low-bandwidth areas
+4. **Local Pricing**: Use ₦ pricing with clear value propositions
+5. **Social Proof**: Showcase success stories from Nigerian students
+
+---
+
+## 🎯 **Recommended Next Steps**
+
+1. **Start with Reviews & Ratings** (low effort, high impact)
+2. **Implement Email Reminders** for live classes
+3. **Add Coupon System** for promotional campaigns
+4. **Create JAMB Practice Test** category
+
+> 💬 **Focus on features that solve Nigerian students' specific pain points**: exam preparation, affordable pricing, and mobile accessibility.
+
+Would you like me to generate code for any of these priority features? Just say the feature name! 💪

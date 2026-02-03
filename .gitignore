@@ -1,0 +1,77 @@
+# =========================
+# OS & Editor files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+config.php
+secrets.php
+
+# =========================
+# Dependency folders
+# =========================
+node_modules/
+vendor/
+venv/
+__pycache__/
+*.pyc
+
+# =========================
+# Build & Cache files
+# =========================
+dist/
+build/
+.cache/
+pytest_cache/
+coverage/
+
+# =========================
+# Uploaded / Generated files
+# =========================
+uploads/
+storage/
+tmp/
+cache/
+
+# =========================
+# Database files
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# ZIP / Backup files
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# =========================
+# Git
+# =========================
+.gitignore~
+
+# =========================
+# Termux specific
+# =========================
+.termux/
